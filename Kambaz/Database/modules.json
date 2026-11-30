@@ -1,0 +1,200 @@
+[
+  {
+    "_id": "M101",
+    "name": "Introduction to Rocketry",
+    "course": "RS101",
+    "description": "Introduction to Rocketry module for RS101.",
+    "lessons": [
+      {
+        "_id": "M101-L1",
+        "name": "Course overview",
+        "description": "Course overview for module M101.",
+        "module": "M101"
+      },
+      {
+        "_id": "M101-L2",
+        "name": "History of rocketry",
+        "description": "History of rocketry for module M101.",
+        "module": "M101"
+      },
+      {
+        "_id": "M101-L3",
+        "name": "Why rockets work (Newton's laws)",
+        "description": "Why rockets work (Newton's laws) for module M101.",
+        "module": "M101"
+      },
+      {
+        "_id": "M101-L4",
+        "name": "My study notes",
+        "description": "My study notes for module M101.",
+        "module": "M101"
+      }
+    ]
+  },
+  {
+    "_id": "M102",
+    "name": "Fuel and Combustion",
+    "course": "RS101",
+    "description": "Fuel and Combustion module for RS101.",
+    "lessons": [
+      {
+        "_id": "M102-L1",
+        "name": "Propellant types",
+        "description": "Propellant types for module M102.",
+        "module": "M102"
+      },
+      {
+        "_id": "M102-L2",
+        "name": "The combustion chamber",
+        "description": "The combustion chamber for module M102.",
+        "module": "M102"
+      },
+      {
+        "_id": "L204",
+        "name": "Nozzle Design",
+        "description": "How nozzle shape affects thrust.",
+        "module": "M102"
+      }
+    ]
+  },
+  {
+    "_id": "M103",
+    "name": "Nozzles and Thrust",
+    "course": "RS101",
+    "description": "Nozzles and Thrust module for RS101.",
+    "lessons": [
+      {
+        "_id": "M103-L1",
+        "name": "Nozzle shapes",
+        "description": "Nozzle shapes for module M103.",
+        "module": "M103"
+      },
+      {
+        "_id": "M103-L2",
+        "name": "Thrust and specific impulse",
+        "description": "Thrust and specific impulse for module M103.",
+        "module": "M103"
+      }
+    ]
+  },
+  {
+    "_id": "M201",
+    "name": "Introduction to Aerodynamics",
+    "course": "RS102",
+    "description": "Introduction to Aerodynamics module for RS102.",
+    "lessons": [
+      {
+        "_id": "M201-L1",
+        "name": "Airflow basics",
+        "description": "Airflow basics for module M201.",
+        "module": "M201"
+      },
+      {
+        "_id": "M201-L2",
+        "name": "Airfoils and wings",
+        "description": "Airfoils and wings for module M201.",
+        "module": "M201"
+      }
+    ]
+  },
+  {
+    "_id": "M202",
+    "name": "Lift and Drag",
+    "course": "RS102",
+    "description": "Lift and Drag module for RS102.",
+    "lessons": [
+      {
+        "_id": "M202-L1",
+        "name": "Generating lift",
+        "description": "Generating lift for module M202.",
+        "module": "M202"
+      },
+      {
+        "_id": "M202-L2",
+        "name": "Reducing drag",
+        "description": "Reducing drag for module M202.",
+        "module": "M202"
+      }
+    ]
+  },
+  {
+    "_id": "M203",
+    "name": "Compressible Flow",
+    "course": "RS102",
+    "description": "Compressible Flow module for RS102.",
+    "lessons": [
+      {
+        "_id": "M203-L1",
+        "name": "Mach number",
+        "description": "Mach number for module M203.",
+        "module": "M203"
+      },
+      {
+        "_id": "M203-L2",
+        "name": "Shock waves",
+        "description": "Shock waves for module M203.",
+        "module": "M203"
+      }
+    ]
+  },
+  {
+    "_id": "M301",
+    "name": "Mission Design",
+    "course": "RS103",
+    "description": "Mission Design module for RS103.",
+    "lessons": [
+      {
+        "_id": "M301-L1",
+        "name": "Orbital mechanics",
+        "description": "Orbital mechanics for module M301.",
+        "module": "M301"
+      },
+      {
+        "_id": "M301-L2",
+        "name": "Choosing an orbit",
+        "description": "Choosing an orbit for module M301.",
+        "module": "M301"
+      }
+    ]
+  },
+  {
+    "_id": "M302",
+    "name": "Structures and Thermal Control",
+    "course": "RS103",
+    "description": "Structures and Thermal Control module for RS103.",
+    "lessons": [
+      {
+        "_id": "M302-L1",
+        "name": "Spacecraft structures",
+        "description": "Spacecraft structures for module M302.",
+        "module": "M302"
+      },
+      {
+        "_id": "M302-L2",
+        "name": "Heat management",
+        "description": "Heat management for module M302.",
+        "module": "M302"
+      }
+    ]
+  },
+  {
+    "_id": "M303",
+    "name": "Power and Payload",
+    "course": "RS103",
+    "description": "Power and Payload module for RS103.",
+    "lessons": [
+      {
+        "_id": "M303-L1",
+        "name": "Solar power",
+        "description": "Solar power for module M303.",
+        "module": "M303"
+      },
+      {
+        "_id": "M303-L2",
+        "name": "Payload integration",
+        "description": "Payload integration for module M303.",
+        "module": "M303"
+      }
+    ]
+  }
+]

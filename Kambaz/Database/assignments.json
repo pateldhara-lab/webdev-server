@@ -1,0 +1,92 @@
+[
+  {
+    "_id": "A101",
+    "title": "A1 - Rocket Equation",
+    "course": "RS101",
+    "description": "Solve the ideal rocket equation for three mission profiles and submit your worked solutions.",
+    "points": 100,
+    "due": "2024-05-13",
+    "available": "2024-05-06"
+  },
+  {
+    "_id": "A102",
+    "title": "A2 - Combustion Chamber",
+    "course": "RS101",
+    "description": "Model the pressure and temperature inside a combustion chamber and summarize the results.",
+    "points": 100,
+    "due": "2024-05-20",
+    "available": "2024-05-13"
+  },
+  {
+    "_id": "A103",
+    "title": "A3 - Nozzle Sizing",
+    "course": "RS101",
+    "description": "Size a converging-diverging nozzle for a given thrust target and justify your design.",
+    "points": 100,
+    "due": "2024-05-27",
+    "available": "2024-05-20"
+  },
+  {
+    "_id": "A201",
+    "title": "A1 - Airfoil Basics",
+    "course": "RS102",
+    "description": "Plot lift and drag coefficients for a symmetric airfoil at several angles of attack.",
+    "points": 100,
+    "due": "2024-05-13",
+    "available": "2024-05-06"
+  },
+  {
+    "_id": "A202",
+    "title": "A2 - Boundary Layers",
+    "course": "RS102",
+    "description": "Describe laminar and turbulent boundary layers and compute their thickness for a flat plate.",
+    "points": 100,
+    "due": "2024-05-20",
+    "available": "2024-05-13"
+  },
+  {
+    "_id": "A203",
+    "title": "A3 - Supersonic Flow",
+    "course": "RS102",
+    "description": "Analyze a normal shock and a simple oblique shock at Mach 2.",
+    "points": 100,
+    "due": "2024-05-27",
+    "available": "2024-05-20"
+  },
+  {
+    "_id": "A204",
+    "title": "A4 - Wing Design",
+    "course": "RS102",
+    "description": "Design a wing for a small aircraft and explain the aerodynamic tradeoffs.",
+    "points": 100,
+    "due": "2024-06-03",
+    "available": "2024-05-27"
+  },
+  {
+    "_id": "A301",
+    "title": "A1 - Mission Concept",
+    "course": "RS103",
+    "description": "Write a one-page concept for a small Earth-orbiting mission.",
+    "points": 100,
+    "due": "2024-05-13",
+    "available": "2024-05-06"
+  },
+  {
+    "_id": "A302",
+    "title": "A2 - Thermal Budget",
+    "course": "RS103",
+    "description": "Estimate the thermal budget of a spacecraft in low Earth orbit.",
+    "points": 100,
+    "due": "2024-05-20",
+    "available": "2024-05-13"
+  },
+  {
+    "_id": "A303",
+    "title": "A3 - Power System",
+    "course": "RS103",
+    "description": "Size the solar arrays and battery for the mission concept.",
+    "points": 100,
+    "due": "2024-05-27",
+    "available": "2024-05-20"
+  }
+]
