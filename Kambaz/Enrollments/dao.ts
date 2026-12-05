@@ -1,18 +1,39 @@
-import { v4 as uuidv4 } from "uuid";
+import model from "./model";
 
-export default function EnrollmentsDao(db: any) {
-  function enrollUserInCourse(userId: string, courseId: string) {
-    const exists = db.enrollments.some(
-      (e: any) => e.user === userId && e.course === courseId
-    );
-    if (!exists) {
-      db.enrollments.push({ _id: uuidv4(), user: userId, course: courseId });
-    }
+export default function EnrollmentsDao() {
+  async function findCoursesForUser(userId: string) {
+    const enrollments = await model.find({ user: userId }).populate("course");
+    // Skip enrollments whose course no longer exists.
+    return enrollments.map((enrollment: any) => enrollment.course).filter(Boolean);
   }
-  function unenrollUserFromCourse(userId: string, courseId: string) {
-    db.enrollments = db.enrollments.filter(
-      (e: any) => !(e.user === userId && e.course === courseId)
-    );
+  async function findUsersForCourse(courseId: string) {
+    const enrollments = await model.find({ course: courseId }).populate("user");
+    return enrollments.map((enrollment: any) => enrollment.user).filter(Boolean);
   }
-  return { enrollUserInCourse, unenrollUserFromCourse };
+  async function enrollUserInCourse(userId: string, courseId: string) {
+    const existing = await model.findOne({ user: userId, course: courseId });
+    if (existing) return existing;
+    return model.create({
+      user: userId,
+      course: courseId,
+      _id: `${userId}-${courseId}`,
+    });
+  }
+  function unenrollUserFromCourse(user: string, course: string) {
+    return model.deleteOne({ user, course });
+  }
+  function unenrollAllUsersFromCourse(courseId: string) {
+    return model.deleteMany({ course: courseId });
+  }
+  function unenrollUserFromAllCourses(userId: string) {
+    return model.deleteMany({ user: userId });
+  }
+  return {
+    findCoursesForUser,
+    findUsersForCourse,
+    enrollUserInCourse,
+    unenrollUserFromCourse,
+    unenrollAllUsersFromCourse,
+    unenrollUserFromAllCourses,
+  };
 }

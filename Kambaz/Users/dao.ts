@@ -1,28 +1,40 @@
 import { v4 as uuidv4 } from "uuid";
+import model from "./model";
 
-export default function UsersDao(db: any) {
-  const findUserByCredentials = (username: string, password: string) =>
-    db.users.find((u: any) => u.username === username && u.password === password);
-  const findUserByUsername = (username: string) =>
-    db.users.find((u: any) => u.username === username);
-  const findUserById = (userId: string) =>
-    db.users.find((u: any) => u._id === userId);
-  const findAllUsers = () => db.users;
+const escapeRegex = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+export default function UsersDao() {
   const createUser = (user: any) => {
     const newUser = { ...user, _id: uuidv4() };
-    db.users = [...db.users, newUser];
-    return newUser;
+    return model.create(newUser);
   };
+  const findAllUsers = () => model.find();
+  const findUserById = (userId: string) => model.findById(userId);
+  const findUserByUsername = (username: string) =>
+    model.findOne({ username });
+  const findUserByCredentials = (username: string, password: string) =>
+    model.findOne({ username, password });
   const updateUser = (userId: string, user: any) => {
-    db.users = db.users.map((u: any) => (u._id === userId ? { ...u, ...user } : u));
-    return db.users.find((u: any) => u._id === userId);
+    const { _id, ...changes } = user ?? {};
+    // A blank password means "leave the password alone".
+    if (!changes.password) delete changes.password;
+    return model.updateOne({ _id: userId }, { $set: changes });
+  };
+  const deleteUser = (userId: string) => model.deleteOne({ _id: userId });
+  const findUsersByRole = (role: string) => model.find({ role });
+  const findUsersByPartialName = (partialName: string) => {
+    const regex = new RegExp(escapeRegex(partialName), "i");
+    return model.find({ $or: [{ firstName: { $regex: regex } }, { lastName: { $regex: regex } }] });
   };
   return {
-    findUserByCredentials,
-    findUserByUsername,
-    findUserById,
-    findAllUsers,
     createUser,
+    findAllUsers,
+    findUserById,
+    findUserByUsername,
+    findUserByCredentials,
     updateUser,
+    deleteUser,
+    findUsersByRole,
+    findUsersByPartialName,
   };
 }

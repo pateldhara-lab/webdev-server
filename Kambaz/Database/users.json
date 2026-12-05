@@ -124,5 +124,19 @@
     "section": "S103",
     "lastActivity": "2023-04-08",
     "totalActivity": "14:05:59"
+  },
+  {
+    "_id": "999",
+    "username": "admin",
+    "password": "admin123",
+    "firstName": "Dhara",
+    "lastName": "Patel",
+    "email": "admin@example.com",
+    "dob": "2000-01-01",
+    "role": "ADMIN",
+    "loginId": "001234599A",
+    "section": "S101",
+    "lastActivity": "2023-04-01",
+    "totalActivity": "00:00:00"
   }
 ]
